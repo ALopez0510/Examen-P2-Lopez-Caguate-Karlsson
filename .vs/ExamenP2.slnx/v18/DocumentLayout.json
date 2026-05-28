@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexander\\Downloads\\ExamenP2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5D88A2-173E-4AB3-AB95-F06B713E19F8}|ExamenP2\\ExamenP2.csproj|C:\\Users\\Alexander\\Downloads\\ExamenP2\\examenp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6E5D88A2-173E-4AB3-AB95-F06B713E19F8}|ExamenP2\\ExamenP2.csproj|solutionrelative:examenp2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5D88A2-173E-4AB3-AB95-F06B713E19F8}|ExamenP2\\ExamenP2.csproj|c:\\users\\alexander\\downloads\\examenp2\\examenp2\\models\\digimonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5D88A2-173E-4AB3-AB95-F06B713E19F8}|ExamenP2\\ExamenP2.csproj|solutionrelative:examenp2\\models\\digimonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5D88A2-173E-4AB3-AB95-F06B713E19F8}|ExamenP2\\ExamenP2.csproj|C:\\Users\\Alexander\\Downloads\\ExamenP2\\examenp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5D88A2-173E-4AB3-AB95-F06B713E19F8}|ExamenP2\\ExamenP2.csproj|solutionrelative:examenp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alexander\\Downloads\\ExamenP2\\ExamenP2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExamenP2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Alexander\\Downloads\\ExamenP2\\ExamenP2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ExamenP2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T14:41:50.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Alexander\\Downloads\\ExamenP2\\ExamenP2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ExamenP2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Alexander\\Downloads\\ExamenP2\\ExamenP2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ExamenP2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:40:56.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DigimonModels.cs",
+              "DocumentMoniker": "C:\\Users\\Alexander\\Downloads\\ExamenP2\\ExamenP2\\Models\\DigimonModels.cs",
+              "RelativeDocumentMoniker": "ExamenP2\\Models\\DigimonModels.cs",
+              "ToolTip": "C:\\Users\\Alexander\\Downloads\\ExamenP2\\ExamenP2\\Models\\DigimonModels.cs",
+              "RelativeToolTip": "ExamenP2\\Models\\DigimonModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:39:05.843Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
